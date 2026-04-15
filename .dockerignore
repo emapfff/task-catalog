@@ -1,0 +1,8 @@
+.gradle/
+build/
+.git/
+.gitignore
+.idea/
+*.iml
+*.md
+HELP.md
